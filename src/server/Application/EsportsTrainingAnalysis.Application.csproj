@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EsportsTrainingAnalysis.Application</RootNamespace>
+    <AssemblyName>EsportsTrainingAnalysis.Application</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\EsportsTrainingAnalysis.Domain.csproj" />
+    <ProjectReference Include="..\..\shared\Contracts\EsportsTrainingAnalysis.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

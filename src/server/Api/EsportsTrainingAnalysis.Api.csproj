@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EsportsTrainingAnalysis.Api</RootNamespace>
+    <AssemblyName>EsportsTrainingAnalysis.Api</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Application\EsportsTrainingAnalysis.Application.csproj" />
+    <ProjectReference Include="..\Infrastructure\EsportsTrainingAnalysis.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
