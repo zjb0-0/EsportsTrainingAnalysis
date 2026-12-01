@@ -98,3 +98,6 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local report working directory (baseline backup, edit scripts, intermediate checks)
+/report_work/
